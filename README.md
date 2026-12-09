@@ -1,5 +1,7 @@
 # Knowledge Badge "Barrierefrei lehren" (KB-BFL) 
 
+Das Knowledge Badge „Barrierefrei lehren“ (KB-BFL) richtet sich an Lehrpersonen und Interessierte, die ihre (Lehr-)Kompetenzen im Bereich der digitalen Barrierefreiheit erweitern möchten.
+
 Dieses öffentliche Repository dient als zentrale Dateiablage für das Knowledge Badge "Barrierefrei lehren". Hier befinden sich alle relevanten Unterlagen, Materialien und Ressourcen.
 
 **Hinweis:** Nicht öffentliche und vertrauliche Unterlagen (bspw. die Prüfungsfragen) sind nicht in diesem GitHub-Projekt enthalten, sondern an einem separaten, geschützten Ablageort hinterlegt.
