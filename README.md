@@ -16,7 +16,7 @@ Dieses öffentliche Repository dient als zentrale Dateiablage für das Knowledge
   - 26.02.2027 (Freitag) um 14.00 Uhr in Nürnberg. [tollwerkstatt](https://tollwerkstatt.de/) c/o tollwerk GmbH, Klingenhofstraße 5, 90411 Nürnberg, Wegbeschreibung folgt.
   - 11.03.2027 (Donnerstag) um 17.00 Uhr in Wien. Inclusive Digital Education Lab der Uni Wien, Raum/Adresse folgt.
   - 16.03.2027 (Dienstag) um 14.30 Uhr in Dortmund. Raum/Adresse folgt.
-  - 16.03.2027 (Dienstag) um 14.00 Uhr in Zürich. Raum/Adresse folgt.
+  - 16.03.2027 (Dienstag) um 14.00 Uhr in Zürich. ETH Zürich, Rämistrasse 101, Zürich, Raum HG F 33.5 (Hauptgebäude der ETH Zürich, Etage F, Raum 33.5), [Wegbeschreibung für Menschen mit Sehbehinderungen](https://ethz.ch/de/campus/erreichen/wegbeschreibungen.html#hg).
 
 
 - Die 6. Prüfungsrunde wird voraussichtlich im September/Oktober 2027 stattfinden.
