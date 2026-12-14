@@ -23,6 +23,8 @@ Dieses öffentliche Repository dient als zentrale Dateiablage für das Knowledge
 
 Prüfungstermine und -orte werden generell hier und durch IAAP-DACH bekanntgegeben.
 
+Die Anmeldung erfolgt über das [Anmeldeformular für KnowledgeBadges, Prüfungsrunde Frühjahr 2027](https://survey.hdm-stuttgart.de/229677?lang=de).
+
 Kosten: Um die Unkosten der Prüfung zu decken, erheben wir einen Beitrag von 50€ für IAAP-Mitglieder bzw. 100€ für Nicht-Mitglieder (Bezahlung auf Rechnung).
 
 ## Weitere Informationen 
