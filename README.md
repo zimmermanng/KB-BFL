@@ -9,6 +9,7 @@ Dieses öffentliche Repository dient als zentrale Dateiablage für das Knowledge
 ## Informationen und Anmeldung zur nächsten Prüfungsrunde
 
 - Die 5. Prüfungsrunde findet im Februar/März 2027 statt. Folgende Termin sind bereits verfügbar:
+  - 03.02.2027 (Mittwoch) um 13.00 Uhr in Hamburg. adesso SE, Willy-Brandt-Straße 1, 20457 Hamburg, Etage 4 (bitte am Empfang melden).
   - 05.02.2027 (Freitag) um 16.00 Uhr in Stuttgart. HdM Stuttgart, Raum/Adresse folgt.
   - 12.02.2027 (Freitag) um 13.00 Uhr in Wien. [Büro der Vereinten Nationen](https://www.unvienna.org/unvienna/index.html) (im Rahmen der [ZeroCon27](https://zeroproject.org/conferences/zero-project-conference-2027)), Raum/Adresse folgt.
   - 15.02.2027 (Montag) um 15.00 Uhr in Siegen. Universität Siegen, Kohlbettstr. 15, 57072 Siegen, Raum voraussichtlich US-F 104.
